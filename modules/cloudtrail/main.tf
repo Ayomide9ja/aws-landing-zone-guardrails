@@ -123,8 +123,8 @@ resource "aws_s3_bucket_policy" "logs" {
         Resource  = "${aws_s3_bucket.logs.arn}/AWSLogs/${var.organization_id}/*"
         Condition = {
           StringEquals = {
-            "s3:x-amz-acl"      = "bucket-owner-full-control"
-            "aws:SourceOrg"     = var.organization_id
+            "s3:x-amz-acl"  = "bucket-owner-full-control"
+            "aws:SourceOrg" = var.organization_id
           }
         }
       },

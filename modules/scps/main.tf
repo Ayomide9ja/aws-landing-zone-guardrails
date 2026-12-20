@@ -39,8 +39,8 @@ locals {
     "deny-outside-allowed-regions" = jsonencode({
       Version = "2012-10-17"
       Statement = [{
-        Sid       = "DenyOutsideAllowedRegions"
-        Effect    = "Deny"
+        Sid    = "DenyOutsideAllowedRegions"
+        Effect = "Deny"
         NotAction = [
           "iam:*", "organizations:*", "route53:*", "cloudfront:*",
           "sts:*", "support:*", "account:*", "billing:*", "ce:*",
