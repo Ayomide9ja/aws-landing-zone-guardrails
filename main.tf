@@ -40,7 +40,6 @@ module "config" {
   source = "./modules/config"
   count  = var.enable_config ? 1 : 0
 
-  organization_id            = var.organization_id
-  delegated_admin_account_id = var.delegated_admin_account_id
-  tags                       = local.common_tags
+  organization_id = var.organization_id
+  tags            = local.common_tags
 }

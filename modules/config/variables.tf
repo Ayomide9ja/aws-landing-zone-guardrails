@@ -5,12 +5,6 @@ variable "organization_id" {
   type        = string
 }
 
-variable "delegated_admin_account_id" {
-  description = "Optional delegated administrator account for AWS Config."
-  type        = string
-  default     = ""
-}
-
 variable "managed_rules" {
   description = "Managed Config rules to enable, keyed by rule name with the AWS source identifier as value."
   type        = map(string)
