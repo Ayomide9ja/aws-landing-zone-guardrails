@@ -50,7 +50,7 @@ resource "aws_guardduty_organization_configuration" "this" {
     }
     kubernetes {
       audit_logs {
-        auto_enable = true
+        enable = true
       }
     }
     malware_protection {
